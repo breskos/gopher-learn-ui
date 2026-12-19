@@ -1,0 +1,1 @@
+{"kind":"model","version":2,"data":{"task":"regression","target":"y","columns":[{"name":"a","kind":"numeric"},{"name":"b","kind":"numeric"},{"name":"c","kind":"numeric"}],"linear":{"weights":[3.0052484263864794,-2.001040404860539,0.505331826634123],"bias":4.009200578623809}}}

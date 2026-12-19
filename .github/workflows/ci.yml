@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+      - run: go vet ./... && GOOS=js GOARCH=wasm go vet ./...
+      - name: Test natively
+        run: go test ./...
+      - name: Test in WebAssembly (Node.js)
+        run: GOOS=js GOARCH=wasm go test -exec="$(go env GOROOT)/lib/wasm/go_js_wasm_exec" ./wasm
+      - name: Test gopher-learn.js and the demo
+        run: |
+          go run ./demo/build
+          node wasm/js_test.cjs "$(go env GOROOT)/lib/wasm/wasm_exec.js" demo/web/gopher-learn.wasm
+      - name: Report the module size
+        run: |
+          size=$(stat -c %s demo/web/gopher-learn.wasm)
+          gz=$(gzip -9c demo/web/gopher-learn.wasm | wc -c)
+          echo "gopher-learn.wasm: $size bytes, $gz with gzip" | tee -a "$GITHUB_STEP_SUMMARY"
+          test "$gz" -lt 2000000 # stay below 2 MB with gzip

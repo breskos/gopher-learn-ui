@@ -1,0 +1,785 @@
+{
+ "records": [
+  {
+   "discount": "25 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "1",
+   "order": "ORD-149740",
+   "ordered": "14.01.2026 15:36",
+   "packing": "38 min",
+   "price": "€ 54,49",
+   "shop": "web",
+   "weight": "4,9 kg"
+  },
+  {
+   "discount": "14 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "2",
+   "order": "ORD-525227",
+   "ordered": "08.04.2026 05:38",
+   "packing": "46 min",
+   "price": "€ 23,94",
+   "shop": "web",
+   "weight": "0,5 kg"
+  },
+  {
+   "discount": "3 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "3",
+   "order": "ORD-978649",
+   "ordered": "19.01.2026 00:38",
+   "packing": "54 min",
+   "price": "€ 171,31",
+   "shop": "web",
+   "weight": "12,6 kg"
+  },
+  {
+   "discount": "29 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "4",
+   "order": "ORD-138119",
+   "ordered": "21.03.2026 22:16",
+   "packing": "44 min",
+   "price": "€ 102,64",
+   "shop": "web",
+   "weight": "n/a"
+  },
+  {
+   "discount": "0 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "5",
+   "order": "ORD-882010",
+   "ordered": "08.01.2026 06:31",
+   "packing": "45 min",
+   "price": "€ 92,23",
+   "shop": "web",
+   "weight": "19,0 kg"
+  },
+  {
+   "discount": "26 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "6",
+   "order": "ORD-107174",
+   "ordered": "21.04.2026 14:00",
+   "packing": "14 min",
+   "price": "€ 186,40",
+   "shop": "web",
+   "weight": "12,3 kg"
+  },
+  {
+   "discount": "26 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "7",
+   "order": "ORD-483623",
+   "ordered": "17.03.2026 09:01",
+   "packing": "22 min",
+   "price": "€ 191,10",
+   "shop": "web",
+   "weight": "1,0 kg"
+  },
+  {
+   "discount": "14 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "8",
+   "order": "ORD-257337",
+   "ordered": "23.04.2026 15:26",
+   "packing": "42 min",
+   "price": "€ 89,16",
+   "shop": "web",
+   "weight": "8,1 kg"
+  },
+  {
+   "discount": "9 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "9",
+   "order": "ORD-957692",
+   "ordered": "18.02.2026 15:10",
+   "packing": "18 min",
+   "price": "€ 191,48",
+   "shop": "web",
+   "weight": "10,9 kg"
+  },
+  {
+   "discount": "8 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "10",
+   "order": "ORD-592426",
+   "ordered": "07.03.2026 19:39",
+   "packing": "42 min",
+   "price": "€ 137,34",
+   "shop": "web",
+   "weight": "4,4 kg"
+  },
+  {
+   "discount": "13 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "11",
+   "order": "ORD-281414",
+   "ordered": "08.01.2026 04:31",
+   "packing": "49 min",
+   "price": "€ 183,34",
+   "shop": "web",
+   "weight": "6,7 kg"
+  },
+  {
+   "discount": "5 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "12",
+   "order": "ORD-457840",
+   "ordered": "05.02.2026 02:47",
+   "packing": "35 min",
+   "price": "€ 66,37",
+   "shop": "web",
+   "weight": "7,7 kg"
+  },
+  {
+   "discount": "6 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "13",
+   "order": "ORD-893572",
+   "ordered": "14.01.2026 22:13",
+   "packing": "51 min",
+   "price": "€ 180,86",
+   "shop": "web",
+   "weight": "11,0 kg"
+  },
+  {
+   "discount": "2 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "14",
+   "order": "ORD-917846",
+   "ordered": "26.01.2026 22:58",
+   "packing": "23 min",
+   "price": "€ 65,28",
+   "shop": "web",
+   "weight": "6,5 kg"
+  },
+  {
+   "discount": "1 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "15",
+   "order": "ORD-138494",
+   "ordered": "04.03.2026 15:27",
+   "packing": "47 min",
+   "price": "€ 72,72",
+   "shop": "web",
+   "weight": "18,8 kg"
+  },
+  {
+   "discount": "21 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "16",
+   "order": "ORD-933230",
+   "ordered": "16.03.2026 23:16",
+   "packing": "34 min",
+   "price": "€ 172,70",
+   "shop": "web",
+   "weight": "14,8 kg"
+  },
+  {
+   "discount": "12 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "17",
+   "order": "ORD-839044",
+   "ordered": "18.03.2026 06:54",
+   "packing": "7 min",
+   "price": "€ 108,96",
+   "shop": "web",
+   "weight": "15,8 kg"
+  },
+  {
+   "discount": "23 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "18",
+   "order": "ORD-294905",
+   "ordered": "11.03.2026 01:04",
+   "packing": "57 min",
+   "price": "€ 142,63",
+   "shop": "web",
+   "weight": "9,2 kg"
+  },
+  {
+   "discount": "13 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "19",
+   "order": "ORD-233173",
+   "ordered": "07.03.2026 06:11",
+   "packing": "35 min",
+   "price": "€ 145,21",
+   "shop": "web",
+   "weight": "19,5 kg"
+  },
+  {
+   "discount": "23 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "20",
+   "order": "ORD-883654",
+   "ordered": "05.01.2026 13:42",
+   "packing": "6 min",
+   "price": "€ 179,47",
+   "shop": "web",
+   "weight": "14,6 kg"
+  },
+  {
+   "discount": "9 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "21",
+   "order": "ORD-663233",
+   "ordered": "04.04.2026 00:57",
+   "packing": "29 min",
+   "price": "€ 103,28",
+   "shop": "web",
+   "weight": "4,1 kg"
+  },
+  {
+   "discount": "23 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "22",
+   "order": "ORD-982901",
+   "ordered": "23.03.2026 15:12",
+   "packing": "45 min",
+   "price": "€ 186,26",
+   "shop": "web",
+   "weight": "14,3 kg"
+  },
+  {
+   "discount": "19 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "23",
+   "order": "ORD-558986",
+   "ordered": "28.04.2026 20:15",
+   "packing": "53 min",
+   "price": "€ 105,34",
+   "shop": "web",
+   "weight": "9,3 kg"
+  },
+  {
+   "discount": "1 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "24",
+   "order": "ORD-786636",
+   "ordered": "17.02.2026 06:47",
+   "packing": "26 min",
+   "price": "€ 54,53",
+   "shop": "web",
+   "weight": "10,9 kg"
+  },
+  {
+   "discount": "22 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "25",
+   "order": "ORD-531672",
+   "ordered": "18.03.2026 23:57",
+   "packing": "37 min",
+   "price": "€ 178,47",
+   "shop": "web",
+   "weight": "19,1 kg"
+  },
+  {
+   "discount": "8 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "26",
+   "order": "ORD-734379",
+   "ordered": "04.04.2026 11:39",
+   "packing": "40 min",
+   "price": "€ 46,64",
+   "shop": "web",
+   "weight": "8,3 kg"
+  },
+  {
+   "discount": "20 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "27",
+   "order": "ORD-752096",
+   "ordered": "04.03.2026 18:11",
+   "packing": "29 min",
+   "price": "€ 23,45",
+   "shop": "web",
+   "weight": "4,0 kg"
+  },
+  {
+   "discount": "11 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "28",
+   "order": "ORD-160425",
+   "ordered": "15.02.2026 12:41",
+   "packing": "46 min",
+   "price": "€ 192,18",
+   "shop": "web",
+   "weight": "0,6 kg"
+  },
+  {
+   "discount": "29 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "29",
+   "order": "ORD-552126",
+   "ordered": "13.04.2026 03:58",
+   "packing": "27 min",
+   "price": "€ 202,90",
+   "shop": "web",
+   "weight": "1,7 kg"
+  },
+  {
+   "discount": "8 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "30",
+   "order": "ORD-370372",
+   "ordered": "13.01.2026 17:45",
+   "packing": "26 min",
+   "price": "€ 72,48",
+   "shop": "web",
+   "weight": "0,9 kg"
+  },
+  {
+   "discount": "5 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "31",
+   "order": "ORD-571997",
+   "ordered": "16.02.2026 19:21",
+   "packing": "23 min",
+   "price": "€ 171,05",
+   "shop": "web",
+   "weight": "3,5 kg"
+  },
+  {
+   "discount": "26 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "32",
+   "order": "ORD-245017",
+   "ordered": "30.03.2026 01:12",
+   "packing": "29 min",
+   "price": "€ 45,75",
+   "shop": "web",
+   "weight": "12,2 kg"
+  },
+  {
+   "discount": "14 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "33",
+   "order": "ORD-340674",
+   "ordered": "07.01.2026 16:23",
+   "packing": "39 min",
+   "price": "€ 181,77",
+   "shop": "web",
+   "weight": "8,2 kg"
+  },
+  {
+   "discount": "19 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "34",
+   "order": "ORD-930658",
+   "ordered": "03.04.2026 14:38",
+   "packing": "5 min",
+   "price": "€ 124,51",
+   "shop": "web",
+   "weight": "0,8 kg"
+  },
+  {
+   "discount": "2 %",
+   "express": "ja",
+   "late": "on time",
+   "nr": "35",
+   "order": "ORD-446577",
+   "ordered": "05.03.2026 23:32",
+   "packing": "30 min",
+   "price": "€ 64,83",
+   "shop": "web",
+   "weight": "12,6 kg"
+  },
+  {
+   "discount": "6 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "36",
+   "order": "ORD-563484",
+   "ordered": "11.01.2026 00:02",
+   "packing": "16 min",
+   "price": "€ 119,86",
+   "shop": "web",
+   "weight": "12,9 kg"
+  },
+  {
+   "discount": "22 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "37",
+   "order": "ORD-118977",
+   "ordered": "22.02.2026 23:47",
+   "packing": "40 min",
+   "price": "€ 199,69",
+   "shop": "web",
+   "weight": "17,8 kg"
+  },
+  {
+   "discount": "3 %",
+   "express": "nein",
+   "late": "late",
+   "nr": "38",
+   "order": "ORD-284427",
+   "ordered": "20.02.2026 20:22",
+   "packing": "58 min",
+   "price": "€ 200,10",
+   "shop": "web",
+   "weight": "19,9 kg"
+  },
+  {
+   "discount": "15 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "39",
+   "order": "ORD-455063",
+   "ordered": "28.02.2026 04:52",
+   "packing": "53 min",
+   "price": "€ 57,69",
+   "shop": "web",
+   "weight": "19,7 kg"
+  },
+  {
+   "discount": "18 %",
+   "express": "ja",
+   "late": "late",
+   "nr": "40",
+   "order": "ORD-582930",
+   "ordered": "07.02.2026 20:39",
+   "packing": "44 min",
+   "price": "€ 78,65",
+   "shop": "web",
+   "weight": "17,8 kg"
+  },
+  {
+   "discount": "25 %",
+   "express": "nein",
+   "late": "on time",
+   "nr": "1",
+   "order": "ORD-149740",
+   "ordered": "14.01.2026 15:36",
+   "packing": "38 min",
+   "price": "€ 54,49",
+   "shop": "web",
+   "weight": "n/a"
+  }
+ ],
+ "predictions": [
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.01420880871414191,
+    "on time": 0.9857911912858582
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.2813972685803996,
+    "on time": 0.7186027314196004
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.978620523401105,
+    "on time": 0.021379476598894966
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9900247277654384,
+    "on time": 0.009975272234561615
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9210226259036255,
+    "on time": 0.07897737409637443
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.09851076325745767,
+    "on time": 0.9014892367425423
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.04613971195906237,
+    "on time": 0.9538602880409377
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.10612935982665768,
+    "on time": 0.8938706401733423
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.0768651105458388,
+    "on time": 0.9231348894541611
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9858473014442853,
+    "on time": 0.01415269855571453
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.6422793340951729,
+    "on time": 0.35772066590482704
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9310094932231816,
+    "on time": 0.06899050677681845
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.13770271119166042,
+    "on time": 0.8622972888083396
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.007656942089941164,
+    "on time": 0.9923430579100588
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.05071767240789107,
+    "on time": 0.949282327592109
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.6292348741835545,
+    "on time": 0.3707651258164454
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.2606620109161623,
+    "on time": 0.7393379890838376
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9930502106204736,
+    "on time": 0.006949789379526326
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9971268441856483,
+    "on time": 0.002873155814351546
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.18842232436664638,
+    "on time": 0.8115776756333536
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9975691883053518,
+    "on time": 0.002430811694648277
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.05319118006159883,
+    "on time": 0.946808819938401
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.2931561876160586,
+    "on time": 0.7068438123839413
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.09578290962455893,
+    "on time": 0.9042170903754411
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.1367831674876304,
+    "on time": 0.8632168325123697
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9392193307106261,
+    "on time": 0.060780669289374
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.041274728998110626,
+    "on time": 0.9587252710018894
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9516738949764959,
+    "on time": 0.04832610502350408
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9426684870510107,
+    "on time": 0.05733151294898931
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.014214628752327872,
+    "on time": 0.9857853712476722
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.08096602420554784,
+    "on time": 0.9190339757944521
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9920351311173041,
+    "on time": 0.007964868882695928
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.006899542521428655,
+    "on time": 0.9931004574785715
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.004906481238951917,
+    "on time": 0.995093518761048
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.024512964993341664,
+    "on time": 0.9754870350066583
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9972057403358879,
+    "on time": 0.002794259664112053
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9967030650746251,
+    "on time": 0.0032969349253749113
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9298114905874596,
+    "on time": 0.07018850941254039
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.9973019965466419,
+    "on time": 0.002698003453358042
+   }
+  },
+  {
+   "label": "late",
+   "scores": {
+    "late": 0.99511841571563,
+    "on time": 0.004881584284370114
+   }
+  },
+  {
+   "label": "on time",
+   "scores": {
+    "late": 0.38640830616563254,
+    "on time": 0.6135916938343675
+   }
+  }
+ ]
+}

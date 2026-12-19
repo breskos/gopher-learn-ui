@@ -1,0 +1,6 @@
+# Built by go run ./demo/build
+gopher-learn.wasm
+gopher-learn.js
+wasm_exec.js
+model.json
+sample.json

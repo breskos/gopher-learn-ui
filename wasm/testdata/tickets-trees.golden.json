@@ -1,0 +1,662 @@
+{
+ "records": [
+  {
+   "embedding": "NA",
+   "experience": "beginner",
+   "priority": "medium",
+   "size": "M",
+   "status": "escalated",
+   "tags": "outage; invoice; password reset",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[1.700, -1.979, 0.566, -1.308, 0.370, 0.370, 0.043, 1.600]",
+   "experience": "intermediate",
+   "priority": "high",
+   "size": "S",
+   "status": "escalated",
+   "tags": "password reset; mobile",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.583, -0.378, 0.154, -0.756, -0.514, -0.425, 1.094, -1.752]",
+   "experience": "intermediate",
+   "priority": "high",
+   "size": "S",
+   "status": "resolved",
+   "tags": "api; mobile",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.598, 0.763, -0.166, -0.564, -0.314, -0.020, 0.114, -0.376]",
+   "experience": "expert",
+   "priority": "critical",
+   "size": "S",
+   "status": "escalated",
+   "tags": "billing; login",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.445, -1.083, -1.100, 0.307, -1.074, 0.964, 0.483, 0.231]",
+   "experience": "intermediate",
+   "priority": "low",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "data export; billing; password reset",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-1.158, -1.740, 0.272, 0.188, 0.774, -2.222, 0.522, -0.706]",
+   "experience": "beginner",
+   "priority": "critical",
+   "size": "S",
+   "status": "resolved",
+   "tags": "mobile; login; api",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[1.374, -1.397, -0.506, 0.459, -1.384, 0.135, -0.979, 0.351]",
+   "experience": "expert",
+   "priority": "high",
+   "size": "M",
+   "status": "escalated",
+   "tags": "invoice",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.714, -1.700, 0.004, 0.376, -0.350, -0.558, 0.173, -1.879]",
+   "experience": "intermediate",
+   "priority": "high",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "mobile",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.979, 0.166, -0.159, 0.672, -1.284, 0.099, 0.247, -0.394]",
+   "experience": "advanced",
+   "priority": "low",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "mobile",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-0.881, 0.849, 0.934, -0.119, 0.350, -1.015, 1.426, -0.448]",
+   "experience": "beginner",
+   "priority": "high",
+   "size": "M",
+   "status": "escalated",
+   "tags": "invoice",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[0.400, -1.404, -0.080, 0.687, -1.539, -0.832, -0.857, -0.755]",
+   "experience": "beginner",
+   "priority": "critical",
+   "size": "XL",
+   "status": "escalated",
+   "tags": "billing; login; outage",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.203, 0.493, 0.627, -0.139, -0.616, -1.498, 0.563, -0.188]",
+   "experience": "expert",
+   "priority": "high",
+   "size": "S",
+   "status": "escalated",
+   "tags": "billing; outage; password reset",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[1.869, -0.367, -1.290, 0.436, 0.015, 2.411, 0.307, -0.045]",
+   "experience": "advanced",
+   "priority": "medium",
+   "size": "S",
+   "status": "escalated",
+   "tags": "invoice; mobile",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.928, -1.004, -1.227, 0.688, -1.429, 0.372, -0.281, 0.859]",
+   "experience": "expert",
+   "priority": "medium",
+   "size": "M",
+   "status": "resolved",
+   "tags": "data export; mobile",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[0.548, -1.282, -1.084, -0.268, 2.596, 0.653, -0.515, -1.483]",
+   "experience": "intermediate",
+   "priority": "high",
+   "size": "S",
+   "status": "escalated",
+   "tags": "billing; mobile; invoice",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[1.256, 0.730, 0.540, 1.032, 0.132, -1.384, -1.256, -0.367]",
+   "experience": "beginner",
+   "priority": "low",
+   "size": "XL",
+   "status": "escalated",
+   "tags": "billing",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[0.157, 0.419, 0.058, -0.022, -1.323, 0.403, -2.546, -1.690]",
+   "experience": "advanced",
+   "priority": "high",
+   "size": "S",
+   "status": "resolved",
+   "tags": "mobile",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[0.520, 1.479, -2.038, 0.756, -0.595, -1.065, -0.505, -0.869]",
+   "experience": "beginner",
+   "priority": "high",
+   "size": "XL",
+   "status": "escalated",
+   "tags": "outage",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-1.666, 0.216, 1.258, -0.306, 0.732, 0.208, -0.246, -0.666]",
+   "experience": "beginner",
+   "priority": "high",
+   "size": "M",
+   "status": "escalated",
+   "tags": "billing; api",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.160, 0.548, -1.249, 0.672, 0.419, -1.538, 0.443, -1.420]",
+   "experience": "intermediate",
+   "priority": "low",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "billing; api",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.029, -1.373, -0.924, 0.712, -0.142, 1.133, 0.517, -0.116]",
+   "experience": "advanced",
+   "priority": "low",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "data export; api; mobile",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[0.300, 0.547, -0.889, -0.703, -1.983, 1.733, 0.143, -0.116]",
+   "experience": "beginner",
+   "priority": "critical",
+   "size": "M",
+   "status": "escalated",
+   "tags": "invoice; data export; billing",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[0.184, -0.088, 1.944, 0.202, -0.182, -0.467, 0.139, 1.247]",
+   "experience": "intermediate",
+   "priority": "critical",
+   "size": "L",
+   "status": "escalated",
+   "tags": "password reset; data export",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.888, 0.570, 0.436, 0.010, -0.571, 0.211, -0.131, 0.341]",
+   "experience": "beginner",
+   "priority": "low",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "password reset",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[0.848, -1.436, -0.524, 0.769, 1.006, -0.684, 0.085, -0.363]",
+   "experience": "intermediate",
+   "priority": "critical",
+   "size": "L",
+   "status": "escalated",
+   "tags": "invoice; billing; outage",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-0.938, 0.179, 0.231, -0.286, 1.716, -0.263, 0.413, 0.674]",
+   "experience": "beginner",
+   "priority": "medium",
+   "size": "S",
+   "status": "resolved",
+   "tags": "password reset",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.133, 1.005, 0.346, 0.553, -0.179, -0.963, 1.873, -1.682]",
+   "experience": "expert",
+   "priority": "high",
+   "size": "S",
+   "status": "escalated",
+   "tags": "outage; api; invoice",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[1.301, 1.090, 2.154, 0.242, -0.489, 1.203, 0.686, 0.109]",
+   "experience": "beginner",
+   "priority": "low",
+   "size": "S",
+   "status": "escalated",
+   "tags": "login",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-2.490, -0.544, 0.230, 0.406, -1.260, 0.030, 0.129, -0.482]",
+   "experience": "beginner",
+   "priority": "medium",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "api; login",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[-0.516, 1.652, -1.412, -0.493, -0.159, 0.187, -0.019, -1.648]",
+   "experience": "beginner",
+   "priority": "low",
+   "size": "S",
+   "status": "escalated",
+   "tags": "api; data export; outage",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-1.327, 1.153, -1.736, 0.126, 0.209, 1.361, -1.397, 0.811]",
+   "experience": "advanced",
+   "priority": "high",
+   "size": "L",
+   "status": "escalated",
+   "tags": "invoice; billing",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-0.722, 0.338, -0.119, 0.920, -0.938, -0.474, -1.834, -1.184]",
+   "experience": "advanced",
+   "priority": "high",
+   "size": "S",
+   "status": "resolved",
+   "tags": "billing; mobile",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-0.672, -0.798, -0.164, -0.371, 1.017, -1.415, -0.558, 0.287]",
+   "experience": "expert",
+   "priority": "critical",
+   "size": "M",
+   "status": "resolved",
+   "tags": "invoice; data export",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[1.572, 0.560, 1.105, -0.445, 0.654, 2.009, 0.429, 0.095]",
+   "experience": "beginner",
+   "priority": "critical",
+   "size": "S",
+   "status": "escalated",
+   "tags": "login; billing",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[0.759, -0.580, 1.353, 2.064, -1.004, 0.272, 0.118, -0.963]",
+   "experience": "advanced",
+   "priority": "medium",
+   "size": "L",
+   "status": "escalated",
+   "tags": "outage",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.389, -0.840, 0.653, -0.360, -0.240, -1.235, 1.185, -0.364]",
+   "experience": "expert",
+   "priority": "high",
+   "size": "L",
+   "status": "resolved",
+   "tags": "login",
+   "tier": "bronze"
+  },
+  {
+   "embedding": "[-0.356, -1.943, 0.081, 2.148, 0.148, 0.915, 0.517, 0.285]",
+   "experience": "intermediate",
+   "priority": "medium",
+   "size": "XL",
+   "status": "resolved",
+   "tags": "outage; invoice",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.016, 0.239, 1.141, -0.329, -1.161, -0.336, 1.031, 0.949]",
+   "experience": "expert",
+   "priority": "medium",
+   "size": "M",
+   "status": "resolved",
+   "tags": "invoice",
+   "tier": "gold"
+  },
+  {
+   "embedding": "[-0.412, 0.772, -0.942, 0.455, -1.478, 1.641, -2.426, -0.520]",
+   "experience": "expert",
+   "priority": "critical",
+   "size": "L",
+   "status": "escalated",
+   "tags": "mobile; invoice; billing",
+   "tier": "silver"
+  },
+  {
+   "embedding": "[3.279, 0.436, 0.391, -0.728, -0.340, 0.015, -0.148, -0.104]",
+   "experience": "intermediate",
+   "priority": "medium",
+   "size": "S",
+   "status": "escalated",
+   "tags": "data export",
+   "tier": "silver"
+  },
+  {
+   "embedding": "n/a",
+   "experience": "beginner",
+   "priority": "medium",
+   "size": "M",
+   "status": "escalated",
+   "tags": "outage; invoice; password reset",
+   "tier": "silver"
+  }
+ ],
+ "predictions": [
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9201521776460151,
+    "resolved": 0.07984782235398491
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.8476119311029531,
+    "resolved": 0.15238806889704687
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.07561941158272356,
+    "resolved": 0.9243805884172764
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9360276706430812,
+    "resolved": 0.06397232935691875
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.010899579580329721,
+    "resolved": 0.9891004204196703
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.08461855653570416,
+    "resolved": 0.9153814434642958
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.8670067195731577,
+    "resolved": 0.13299328042684228
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.030379584934717818,
+    "resolved": 0.9696204150652822
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.016670736316651502,
+    "resolved": 0.9833292636833485
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9685937599731035,
+    "resolved": 0.031406240026896515
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9672096250053657,
+    "resolved": 0.03279037499463433
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9359583275229529,
+    "resolved": 0.0640416724770471
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.8287352979634005,
+    "resolved": 0.1712647020365995
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.0198011930598877,
+    "resolved": 0.9801988069401123
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9216841559074532,
+    "resolved": 0.07831584409254674
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.6842445901585028,
+    "resolved": 0.31575540984149725
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.3136323231942064,
+    "resolved": 0.6863676768057936
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9925352336753104,
+    "resolved": 0.007464766324689574
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9249333827329946,
+    "resolved": 0.0750666172670054
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.01778122572667673,
+    "resolved": 0.9822187742733233
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.013240696197113988,
+    "resolved": 0.986759303802886
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.984169559328486,
+    "resolved": 0.015830440671513936
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.966016791616195,
+    "resolved": 0.033983208383804926
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.02480722195831042,
+    "resolved": 0.9751927780416896
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9255458469177148,
+    "resolved": 0.07445415308228519
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.06915620099134434,
+    "resolved": 0.9308437990086557
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9822093378032882,
+    "resolved": 0.01779066219671178
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9393917461554157,
+    "resolved": 0.060608253844584375
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.02252885073842925,
+    "resolved": 0.9774711492615707
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.8852339301732648,
+    "resolved": 0.1147660698267352
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.7920807219928478,
+    "resolved": 0.20791927800715218
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.09019766642346527,
+    "resolved": 0.9098023335765347
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.11931837939627143,
+    "resolved": 0.8806816206037286
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.958918619815295,
+    "resolved": 0.04108138018470496
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.8665821821404744,
+    "resolved": 0.13341781785952553
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.032359395195849405,
+    "resolved": 0.9676406048041506
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.15693295496884896,
+    "resolved": 0.843067045031151
+   }
+  },
+  {
+   "label": "resolved",
+   "scores": {
+    "escalated": 0.11978736867260664,
+    "resolved": 0.8802126313273934
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9290990441363597,
+    "resolved": 0.0709009558636403
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9157120909937568,
+    "resolved": 0.08428790900624321
+   }
+  },
+  {
+   "label": "escalated",
+   "scores": {
+    "escalated": 0.9201521776460151,
+    "resolved": 0.07984782235398491
+   }
+  }
+ ]
+}

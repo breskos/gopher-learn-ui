@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gopher-learn in the browser</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1f; --muted: #6b6b70;
+    --line: #dedee3; --accent: #00758f; --bar: #c9e7ee; --error: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151517; --card: #1f1f22; --text: #ececef; --muted: #9a9aa2;
+            --line: #34343a; --accent: #5ec8e0; --bar: #1d4652; --error: #ff8a80; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  p.lead { color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 14px; }
+  label { display: block; margin-bottom: 12px; }
+  label span { display: flex; justify-content: space-between; gap: 8px; font-weight: 600; font-size: 14px; }
+  label small { font-weight: 400; color: var(--muted); }
+  input { width: 100%; margin-top: 4px; padding: 8px 10px; font: inherit; color: inherit;
+          background: transparent; border: 1px solid var(--line); border-radius: 8px; }
+  input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+  .label { font-size: 32px; font-weight: 700; color: var(--accent); margin: 0 0 16px; min-height: 48px; }
+  .row { display: grid; grid-template-columns: 90px 1fr 52px; gap: 10px; align-items: center; margin: 8px 0; font-size: 14px; }
+  .track { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; }
+  .fill { height: 100%; background: var(--accent); border-radius: 5px; transition: width .15s; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 16px; }
+  .error { color: var(--error); font-size: 14px; min-height: 21px; }
+  code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Will this order be late?</h1>
+  <p class="lead">A gopher-learn model running in your browser as WebAssembly: no server, the same predictions as in Go. Change a value and the prediction follows.</p>
+  <div class="grid">
+    <form class="card" id="form" autocomplete="off"><h2>Order</h2></form>
+    <section class="card" aria-live="polite">
+      <h2>Prediction</h2>
+      <p class="label" id="label">…</p>
+      <div id="scores"></div>
+      <p class="error" id="error"></p>
+      <p class="meta" id="meta"></p>
+    </section>
+  </div>
+</main>
+<script src="wasm_exec.js"></script>
+<script src="gopher-learn.js"></script>
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id);
+  try {
+    const [gl, saved, sample] = await Promise.all([
+      GopherLearn.init("gopher-learn.wasm"),
+      fetch("model.json").then((r) => r.text()),
+      fetch("sample.json").then((r) => r.json()),
+    ]);
+    const m = gl.load(saved);
+
+    // One field per input column, with what the model expects as a hint.
+    const form = $("form");
+    for (const c of m.columns) {
+      const field = document.createElement("label");
+      const head = document.createElement("span");
+      head.textContent = c.name;
+      const hint = document.createElement("small");
+      hint.textContent = c.format ? `${c.kind}, ${c.format}` : c.kind;
+      head.append(hint);
+      const input = document.createElement("input");
+      input.name = c.name;
+      input.value = sample[c.name] ?? "";
+      field.append(head, input);
+      form.append(field);
+    }
+
+    const predict = () => {
+      const record = Object.fromEntries(new FormData(form));
+      const start = performance.now();
+      try {
+        const p = m.predict(record);
+        const ms = performance.now() - start;
+        $("label").textContent = p.label;
+        $("scores").replaceChildren(...m.labels.map((l) => {
+          const row = document.createElement("div");
+          row.className = "row";
+          const pct = (100 * p.scores[l]).toFixed(1);
+          row.innerHTML = `<span></span><div class="track"><div class="fill" style="width:${pct}%"></div></div><span class="num">${pct} %</span>`;
+          row.firstChild.textContent = l;
+          return row;
+        }));
+        $("error").textContent = "";
+        $("meta").textContent = `${m.task} of “${m.target}”, ${ms < 1 ? (ms * 1000).toFixed(0) + " µs" : ms.toFixed(1) + " ms"} per prediction`;
+      } catch (e) {
+        $("label").textContent = "–";
+        $("scores").replaceChildren();
+        $("error").textContent = e.message;
+      }
+    };
+    form.addEventListener("input", predict);
+    predict();
+  } catch (e) {
+    $("label").textContent = "";
+    $("error").textContent = `${e.message}. Build the example first: go run ./demo/build -serve localhost:8080`;
+  }
+})();
+</script>
+</body>
+</html>
